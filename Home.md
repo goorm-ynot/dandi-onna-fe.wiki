@@ -40,9 +40,7 @@
 - [권한 관리](./authorization.md)
 
 ## 🐛 개발 이슈
-- [알려진 이슈](./known-issues.md)
-- [해결된 문제들](./resolved-issues.md)
-- [성능 최적화 과정](./performance-improvements.md)
+- [해결된 문제들](./해결된-문제들)
 - [크로스 브라우저 대응](./browser-compatibility.md)
 
 ## 🧪 테스트
