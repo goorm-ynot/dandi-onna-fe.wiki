@@ -22,7 +22,7 @@
 - [기술 스택 상세](./tech-stack.md)
 - [아키텍처 설계](./architecture.md)
 - [API 명세서](./api-docs.md)
-- [데이터베이스 설계](./database.md)
+- [컴포넌트 구조](./컴포넌트-구조-명세서)
 - [상태 관리 구조](./state-management.md)
 - [성능 최적화](./performance.md)
 
