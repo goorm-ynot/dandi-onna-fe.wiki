@@ -23,7 +23,7 @@
 - [아키텍처 설계](./architecture.md)
 - [API 명세서](./api-docs.md)
 - [컴포넌트 구조](./컴포넌트-구조-명세서)
-- [상태 관리 구조](./state-management.md)
+- [상태 관리 구조](./상태-관리-구조)
 - [성능 최적화](./performance.md)
 
 ## 📖 개발 가이드
